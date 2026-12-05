@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>ZONE CITY</title><link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script></head><body>
+<canvas id="c"></canvas><div id="cz"></div>
+<div id="hud">
+ <div id="tl"><div id="logo">ZONE CITY</div><div class="bar"><i id="hp"></i></div><div id="lv">Ур. 1</div><div class="bar xp"><i id="xp"></i></div><canvas id="mm" width="120" height="120"></canvas></div>
+ <div id="mis"><b id="mt"></b><span id="md"></span></div>
+ <div id="tr"><span id="mon">$0</span><button id="bm">🗺</button><button id="bg">🚗</button><button id="bs">⚙</button></div>
+ <div id="joy"><i id="knob"></i></div>
+ <div id="rb">
+  <button id="bi" class="mid">Действие</button><button id="bc" class="mid">В авто</button>
+  <button id="bj" class="foot big">⤒</button><button id="br" class="foot">Бег</button>
+  <button id="bgas" class="car big">Газ</button><button id="bbrk" class="car">Тормоз</button>
+ </div>
+</div>
+<div id="pg" class="panel"><h2>Гараж</h2><div id="gl"></div><button class="x">Закрыть</button></div>
+<div id="pm" class="panel"><h2>Карта</h2><canvas id="mb" width="360" height="360"></canvas><button class="x">Закрыть</button></div>
+<div id="ps" class="panel"><h2>Настройки</h2><button id="sh">Тени: вкл</button><button id="fs">Полный экран</button><button id="rs">Сбросить прогресс</button><button class="x">Закрыть</button></div>
+<div id="toast"></div><div id="rot"><div>📱↻<br>Поверните телефон</div></div><div id="err"></div>
+<script src="game.js"></script></body></html>
